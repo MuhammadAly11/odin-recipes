@@ -1,0 +1,22 @@
+.title {
+  text-align: center;
+}
+
+li {
+  margin: 10px;
+}
+
+.recipes-list {
+  width: 70%;
+  background-color: hsl(208, 100%, 86%);
+  margin: 0px auto;
+  font-size: large;
+}
+
+.credit {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
